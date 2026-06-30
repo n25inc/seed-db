@@ -1,0 +1,33 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/engine-memory",
+    "crates/catalog-memory",
+    "crates/router-single",
+    "crates/placement-local",
+    "crates/runtime-local",
+    "crates/seed-db",
+]
+default-members = ["crates/seed-db"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0"
+repository = "https://github.com/n25inc/seed-db"
+
+[workspace.dependencies]
+seed-core = { path = "crates/core" }
+seed-engine-memory = { path = "crates/engine-memory" }
+seed-catalog-memory = { path = "crates/catalog-memory" }
+seed-router-single = { path = "crates/router-single" }
+seed-placement-local = { path = "crates/placement-local" }
+seed-runtime-local = { path = "crates/runtime-local" }
+
+async-trait = "0.1"
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "1"
+tokio = { version = "1", features = ["rt", "macros", "sync"] }

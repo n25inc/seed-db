@@ -1,0 +1,17 @@
+[package]
+name = "seed-runtime-local"
+description = "Local shard runtime for Seed DB"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+async-trait = { workspace = true }
+futures = { workspace = true }
+seed-core = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+seed-engine-memory = { workspace = true }
+tokio = { workspace = true, features = ["rt-multi-thread", "macros"] }

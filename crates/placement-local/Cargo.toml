@@ -1,0 +1,11 @@
+[package]
+name = "seed-placement-local"
+description = "Local placement strategy for Seed DB"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+async-trait = { workspace = true }
+seed-core = { workspace = true }

@@ -1,0 +1,34 @@
+[package]
+name = "seed-db"
+description = "Embedded document database with pluggable storage engines"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = ["memory"]
+memory = [
+    "dep:seed-catalog-memory",
+    "dep:seed-engine-memory",
+    "dep:seed-placement-local",
+    "dep:seed-router-single",
+    "dep:seed-runtime-local",
+]
+
+[dependencies]
+seed-core = { workspace = true }
+seed-catalog-memory = { workspace = true, optional = true }
+seed-engine-memory = { workspace = true, optional = true }
+seed-placement-local = { workspace = true, optional = true }
+seed-router-single = { workspace = true, optional = true }
+seed-runtime-local = { workspace = true, optional = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["rt-multi-thread", "macros"] }
+
+[[example]]
+name = "embedded_smoke"
+required-features = ["memory"]

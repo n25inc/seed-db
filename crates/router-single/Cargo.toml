@@ -1,0 +1,10 @@
+[package]
+name = "seed-router-single"
+description = "Single-shard router for Seed DB"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+seed-core = { workspace = true }

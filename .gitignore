@@ -1,0 +1,14 @@
+# Rust build artifacts
+/target/
+
+# Backup files created by rustfmt
+**/*.rs.bk
+
+# Debug symbols
+*.pdb
+
+# macOS
+.DS_Store
+
+# Local database paths from examples
+/data/
